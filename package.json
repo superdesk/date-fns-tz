@@ -114,7 +114,7 @@
     "bytes-iec": "^3.1.1",
     "date-fns": "4.0.0-alpha.1",
     "glob": "^10.3.12",
-    "minimatch": "^10.0.1",
+    "minimatch": "^11.0.10",
     "picocolors": "^1.0.0",
     "tinybench": "^2.7.0",
     "typescript": "^5.5.4",
